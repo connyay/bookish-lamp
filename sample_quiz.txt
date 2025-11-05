@@ -1,0 +1,38 @@
+1. What is the capital of France?
+a. London
+b. Berlin
+*c. Paris
+d. Madrid
+
+2. Which of the following are programming languages? (Select all that apply)
+*a. Python
+b. HTML
+*c. Rust
+*d. Java
+e. CSS
+
+Answer: a, c, d
+
+3. What does CPU stand for?
+A) Central Processing Unit
+B) Computer Personal Unit
+C) Central Processor Universal
+D) Control Processing Unit
+
+Answer: A
+
+4. What is 2 + 2?
+1) 3
+2) 4
+3) 5
+4) 6
+
+Answer: 2
+
+5. Which statement is true about Rust?
+a. It has a garbage collector
+b. It requires manual memory management like C
+c. It uses ownership and borrowing for memory safety
+d. It compiles to bytecode
+
+Answer: c

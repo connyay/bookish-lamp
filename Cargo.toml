@@ -1,0 +1,10 @@
+[package]
+name = "txt2qti"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+zip = "2.2"
+md5 = "0.7"
+time = "0.3"
